@@ -1,6 +1,6 @@
 
 import './App.css';
-import myProfile from './assets/GradPic2.JPG';
+import myProfile from './assets/GradPic2.jpg';
 import ProjectCard from "./components/ProjectCard";
 import portfolio from './assets/projects/portfolio.jpg';
 import weather from './assets/projects/weather.jpg';
@@ -91,6 +91,7 @@ export default function App() {
 
               <a
                 href="/IT_Support_Resume_2x2(ATS).pdf"
+
                 className="btn secondary"
               >
                 📄 Resume
