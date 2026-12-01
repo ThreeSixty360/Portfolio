@@ -1,8 +1,55 @@
-import React, { useState } from 'react';
+
 import './App.css';
-import bikecultme from './assets/bikecultme.jpg';
+import myProfile from './assets/GradPic2.JPG';
+import ProjectCard from "./components/ProjectCard";
+import portfolio from './assets/projects/portfolio.jpg';
+import weather from './assets/projects/weather.jpg';
+import todo from './assets/projects/todo.jpg';
+import motofuel from './assets/projects/motofuel.jpg';
 
 export default function App() {
+
+  const projects = [
+    {
+      title: "Developer Portfolio",
+      image: portfolio,
+      tech: ["React", "CSS", "Responsive"],
+      description:
+        "A personal portfolio built with React featuring responsive layouts and reusable components.",
+      github: "https://github.com/ThreeSixty360",
+      demo: "#",
+    },
+
+    {
+      title: "Weather App",
+      image: weather,
+      tech: ["React", "API", "CSS"],
+      description:
+        "Weather application using the OpenWeather API with live weather search.",
+      github: "#",
+      demo: "#",
+    },
+
+    {
+      title: "Todo App",
+      image: todo,
+      tech: ["React", "useState", "JavaScript"],
+      description:
+        "Task management application demonstrating React state management.",
+      github: "#",
+      demo: "#",
+    },
+
+    {
+      title: "MotoFuel Calculator",
+      image: motofuel,
+      tech: ["React", "JavaScript", "CSS"],
+      description: "Calculate fuel cost, fuel range, and peso per kilometer for motorcycles.",
+      github: "#",
+      demo: "#"
+    }
+  ];
+
   return (
     <>
       <nav className="navbar">
@@ -39,15 +86,19 @@ export default function App() {
 
             <div className="hero-buttons">
               <a href="#projects" className="btn primary">
-                View Projects
+                🚀 View Projects
               </a>
 
               <a
-                href="/Raymond-Gantala-Resume.pdf"
+                href="/IT_Support_Resume_2x2(ATS).pdf"
                 className="btn secondary"
               >
-                Download Resume
+                📄 Resume
               </a>
+            </div>
+
+            <div className="scroll-indicator">
+              ↓ Scroll Down
             </div>
 
             <div className="tech-stack">
@@ -68,7 +119,7 @@ export default function App() {
 
           <div className="hero-image">
             <img
-              src={bikecultme}
+              src={myProfile}
               alt="Raymond Gantala"
               className="pfp"
             />
@@ -76,12 +127,23 @@ export default function App() {
         </section>
 
         <section className="projects" id="projects">
-          <h2>Projects</h2>
+          <div className="section-heading">
+            <p className="section-label">FEATURED PROJECTS</p>
+            <h2>Things I've Built</h2>
+          </div>
 
           <div className="projects-grid">
-            <div className="project-card">Project 1</div>
-            <div className="project-card">Project 2</div>
-            <div className="project-card">Project 3</div>
+            {projects.map((project) => (
+              <ProjectCard
+                key={project.title}
+                title={project.title}
+                image={project.image}
+                tech={project.tech}
+                description={project.description}
+                github={project.github}
+                demo={project.demo}
+              />
+            ))}
           </div>
         </section>
 

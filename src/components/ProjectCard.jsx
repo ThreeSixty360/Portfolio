@@ -8,6 +8,7 @@ export default function ProjectCard({
 }) {
   return (
     <div className="project-card">
+      <div className="featured-tag">Featured</div>
       <img src={image} alt={title} className="project-image" />
 
       <div className="project-content">
