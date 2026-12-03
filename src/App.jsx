@@ -7,6 +7,7 @@ import weather from './assets/projects/weather.jpg';
 import todo from './assets/projects/todo.jpg';
 import motofuel from './assets/projects/motofuel.jpg';
 
+
 export default function App() {
 
   const projects = [
@@ -91,13 +92,13 @@ export default function App() {
 
               <a
                 href="/IT_Support_Resume_2x2(ATS).pdf"
-
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn secondary"
               >
-                📄 Resume
+                📄 View Resume
               </a>
             </div>
-
             <div className="scroll-indicator">
               ↓ Scroll Down
             </div>
@@ -108,12 +109,6 @@ export default function App() {
               <span>JavaScript</span>
               <span>React</span>
               <span>Python</span>
-            </div>
-
-            <div className="social-links">
-              <a href="https://github.com/ThreeSixty360">GitHub</a>
-              <a href="https://linkedin.com/in/yourusername">LinkedIn</a>
-              <a href="mailto:rcgantala99@gmail.com">Email</a>
             </div>
 
           </div>
@@ -150,8 +145,17 @@ export default function App() {
 
         <section className="contact" id="contact">
           <h2>Contact</h2>
-          <p>rcgantala99@gmail.com</p>
+          <p>+63 0900 000 0000</p>
+
+          <div className="social-links">
+              <a href="https://github.com/ThreeSixty360">GitHub</a>
+              <a href="https://linkedin.com/in/yourusername">LinkedIn</a>
+              <a href="mailto:rcgantala99@gmail.com">Email</a>
+            </div>
+
         </section>
+
+        
 
       </main>
       <footer className="footer">

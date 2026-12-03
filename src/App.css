@@ -406,6 +406,13 @@ section {
   margin-top: 2rem;
 }
 
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .5rem;
+}
+
 .social-links a {
   color: #A1A1AA;
   text-decoration: none;
