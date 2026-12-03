@@ -1,6 +1,7 @@
 
 import './App.css';
 import myProfile from './assets/GradPic2.jpg';
+import myProfile2 from './assets/GradPicEdit.jpg';
 import ProjectCard from "./components/ProjectCard";
 import portfolio from './assets/projects/portfolio.jpg';
 import weather from './assets/projects/weather.jpg';
@@ -117,9 +118,16 @@ export default function App() {
             <img
               src={myProfile}
               alt="Raymond Gantala"
-              className="pfp"
+              className="pfp pfp-default"
+            />
+
+            <img
+              src={myProfile2}
+              alt="Raymond Gantala"
+              className="pfp pfp-hover"
             />
           </div>
+
         </section>
 
         <section className="projects" id="projects">
@@ -148,14 +156,14 @@ export default function App() {
           <p>+63 0900 000 0000</p>
 
           <div className="social-links">
-              <a href="https://github.com/ThreeSixty360">GitHub</a>
-              <a href="https://linkedin.com/in/yourusername">LinkedIn</a>
-              <a href="mailto:rcgantala99@gmail.com">Email</a>
-            </div>
+            <a href="https://github.com/ThreeSixty360">GitHub</a>
+            <a href="https://linkedin.com/in/yourusername">LinkedIn</a>
+            <a href="mailto:rcgantala99@gmail.com">Email</a>
+          </div>
 
         </section>
 
-        
+
 
       </main>
       <footer className="footer">
